@@ -1,0 +1,23 @@
+# OS and editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Secrets and local env
+.env
+.env.*
+!.env.example
+
+# Claude Code personal settings
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Dependencies and builds (for when a stack is chosen)
+node_modules/
+dist/
+build/
+coverage/
+*.log

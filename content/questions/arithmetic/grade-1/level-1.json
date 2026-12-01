@@ -1,0 +1,39 @@
+{
+  "subject": "arithmetic",
+  "grade": "grade-1",
+  "level": 1,
+  "questions": [
+    {
+      "id": "arithmetic-grade-1-l1-001",
+      "type": "number",
+      "prompt": "What is 7 × 8 − 6?",
+      "answer": "50",
+      "explanation": "Multiply first: 7 × 8 = 56, then 56 − 6 = 50.",
+      "tags": ["order-of-operations"]
+    },
+    {
+      "id": "arithmetic-grade-1-l1-002",
+      "type": "choice",
+      "prompt": "What is 1/2 + 1/4?",
+      "choices": ["2/6", "3/4", "1/6", "2/4"],
+      "answer": "3/4",
+      "explanation": "1/2 = 2/4, and 2/4 + 1/4 = 3/4.",
+      "tags": ["fractions"]
+    },
+    {
+      "id": "arithmetic-grade-1-l1-003",
+      "type": "number",
+      "prompt": "What is 0.3 × 4?",
+      "answer": "1.2",
+      "accept": ["6/5"],
+      "explanation": "3 × 4 = 12, with one decimal place: 1.2.",
+      "tags": ["decimals"]
+    },
+    {
+      "id": "arithmetic-grade-1-l1-004",
+      "generator": "add-fractions",
+      "params": { "maxDen": 10 },
+      "tags": ["fractions"]
+    }
+  ]
+}
