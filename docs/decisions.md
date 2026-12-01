@@ -10,6 +10,11 @@ Template:
 **Considered:** …
 ```
 
+## 2026-12-01: Theme is Light or Dark only
+**Decision:** Settings offers two themes, Light and Dark (default Light). No "System" option.
+**Why:** The person asked to keep only Light and Dark.
+**Considered:** Following the device theme with a System option (dropped).
+
 ## 2026-12-01: Repository layout
 **Decision:** Stack-agnostic folders: `app/`, `backend/`, `content/`, `design/`, `docs/`,
 `scripts/`, `tests/`, plus Claude Code setup in `CLAUDE.md` and `.claude/`.

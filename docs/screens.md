@@ -2,7 +2,7 @@
 
 The app is one page with two tabs at the bottom (icons only): **Home** and **Settings**.
 Tests and pickers open as a bottom sheet over the current tab.
-Reference: [`design/mocks/mock-v18.html`](../design/mocks/mock-v18.html).
+Reference: [`design/mocks/mock-v19.html`](../design/mocks/mock-v19.html).
 
 ## Choose user
 Not in the mock yet. Pick or add a profile when the browser has more than one user.
@@ -31,4 +31,4 @@ Title: "Grade up! Now M3", "Down to M1", "Level up! Now Level 4", "Down to Level
 
 ## Settings
 - **You:** Name, School system, Starting grade
-- **App:** Theme (System, Light, Dark), Export progress (JSON), Reset progress (confirm)
+- **App:** Theme (Light, Dark; default Light), Export progress (JSON), Reset progress (confirm)

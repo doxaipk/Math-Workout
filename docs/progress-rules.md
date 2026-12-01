@@ -1,6 +1,6 @@
 # Progress rules
 
-As built in [`mock-v18.html`](../design/mocks/mock-v18.html). Each subject has its own grade,
+As built in [`mock-v19.html`](../design/mocks/mock-v19.html). Each subject has its own grade,
 level and bar.
 
 ## Position

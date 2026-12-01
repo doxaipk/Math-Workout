@@ -1,6 +1,6 @@
 # Design
 
-- `mocks/`: clickable mocks. **Current: [`mock-v18.html`](mocks/mock-v18.html).**
+- `mocks/`: clickable mocks. **Current: [`mock-v19.html`](mocks/mock-v19.html).**
   Older versions are in `mocks/archive/`.
 - `prompts/`: prompts used to build mocks (`mock-v14-prompt.md` rebuilds the v14 layout).
 - `references/`: visual references (`equalizer-sliders.webp`, the LED-equalizer look).

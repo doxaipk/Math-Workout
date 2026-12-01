@@ -11,7 +11,7 @@
 
 ## Users and login
 - Several users can use the app on the same browser, each with their own profile and progress.
-- Each profile has: name, school system (Thailand, US, UK), starting grade, theme.
+- Each profile has: name, school system (Thailand, US, UK), starting grade, theme (Light or Dark).
 
 ## Progress tracking
 - One equalizer-style LED bar per subject on Home, with grade code and 5 level dots.

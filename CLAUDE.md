@@ -28,7 +28,7 @@ A math training app for web and mobile. Prototype stage: planning and mocks, no 
 | `content/questions/` | Question bank as data: `<subject>/<grade>/level-<n>.json` |
 | `content/schema/` | JSON Schema the question files must follow |
 | `content/generators/` | Rules for generated (templated) questions |
-| `design/mocks/` | Clickable HTML mocks. `mock-v18.html` is the current one. |
+| `design/mocks/` | Clickable HTML mocks. `mock-v19.html` is the current one. |
 | `design/prompts/` | Prompts used to build mocks |
 | `design/references/` | Visual references |
 | `docs/` | Product docs and decisions (start at `docs/README.md`) |

@@ -2,7 +2,7 @@
 
 A math training app for students, for web and mobile. Prototype stage: planning and mocks.
 
-- **Try the mock:** open [`design/mocks/mock-v18.html`](design/mocks/mock-v18.html) in a browser.
+- **Try the mock:** open [`design/mocks/mock-v19.html`](design/mocks/mock-v19.html) in a browser.
 - **What it does:** [`docs/features.md`](docs/features.md)
 - **How progress works:** [`docs/progress-rules.md`](docs/progress-rules.md)
 - **Decisions so far:** [`docs/decisions.md`](docs/decisions.md)
